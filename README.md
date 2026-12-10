@@ -79,13 +79,6 @@ pip install -r requirements.txt
 # 4. Ejecutar el dashboard
 streamlit run app.py
 ```
-
-El dashboard se abre en el navegador en **http://localhost:8501**.
-
-> Si el archivo CSV no está en la carpeta, descárgalo desde
-> [Kaggle](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset) y guárdalo junto a
-> `app.py` con el nombre `WA_Fn-UseC_-HR-Employee-Attrition.csv`.
-
 ## Tecnologías
 
 Python · Streamlit · pandas · NumPy · Plotly · SciPy
