@@ -1,12 +1,10 @@
-# 📊 ¿Por qué se van los empleados? — Dashboard de rotación de personal
+# ¿Por qué se van los empleados? — Dashboard de rotación de personal
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP.streamlit.app)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)
 
-**🔗 Dashboard publicado:** https://TU-APP.streamlit.app
 
----
 
 ## Descripción del proyecto
 
@@ -25,10 +23,6 @@ de solo reaccionar a ellas.
 El tablero permite filtrar por departamento, cargo, horas extra, edad e ingreso. Con esos filtros recalcula
 métricas, seis gráficos interactivos (Plotly) y dos pruebas estadísticas (t de Welch y chi-cuadrado), y cierra con una narrativa de
 hallazgos y recomendaciones escrita en lenguaje cotidiano.
-
-## Captura de pantalla
-
-![Dashboard funcionando](docs/captura_dashboard.png)
 
 ## Hallazgos principales del EDA
 
