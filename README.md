@@ -49,44 +49,6 @@ hallazgos y recomendaciones escrita en lenguaje cotidiano.
 | 💡 Hallazgos y recomendaciones | Narrativa para audiencia no técnica: ¿Qué analicé? ¿Qué encontré? ¿Qué significa? ¿Qué se recomendaría? |
 | 📘 Acerca del análisis | Fuente, método, limitaciones, glosario y autoría |
 
-## Estructura del repositorio
-
-```
-├── app.py                                   # Código principal del dashboard
-├── WA_Fn-UseC_-HR-Employee-Attrition.csv    # Dataset (IBM HR Analytics, ~225 KB)
-├── requirements.txt                         # Librerías necesarias (streamlit, pandas, numpy, scipy, plotly)
-├── .streamlit/config.toml                   # Tema visual de la app
-├── docs/captura_dashboard.png               # Captura de pantalla
-└── README.md
-```
-
-## Instalación y ejecución local
-
-Requisitos: **Python 3.11 o superior** y **Git**.
-
-```bash
-# 1. Clonar el repositorio
-git clone https://github.com/TU-USUARIO/dashboard-rotacion-ibm-hr.git
-cd dashboard-rotacion-ibm-hr
-
-# 2. (Opcional) Crear y activar un entorno virtual
-python -m venv .venv
-source .venv/bin/activate        # En Windows: .venv\Scripts\activate
-
-# 3. Instalar dependencias
-pip install -r requirements.txt
-
-# 4. Ejecutar el dashboard
-streamlit run app.py
-```
-## Tecnologías
-
-Python · Streamlit · pandas · NumPy · Plotly · SciPy
-
-## Autor
-
-| | |
-|---|---|
 | **Estudiante** | Cristian Camilo Rico Parroquiano |
 | **Curso** | Programación para el análisis de datos (203008069) — Grupo 38 |
 | **Tutor** | Gerardo Avendaño Prieto |
