@@ -1,10 +1,11 @@
-# ¿Por qué se van los empleados? — Dashboard de rotación de personal
+# 📊 ¿Por qué se van los empleados? — Dashboard de rotación de personal
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP.streamlit.app)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)
 
-
+**🔗 Dashboard publicado:** 
+---https://itemdcristianrico.streamlit.app/
 
 ## Descripción del proyecto
 
@@ -49,6 +50,51 @@ hallazgos y recomendaciones escrita en lenguaje cotidiano.
 | 💡 Hallazgos y recomendaciones | Narrativa para audiencia no técnica: ¿Qué analicé? ¿Qué encontré? ¿Qué significa? ¿Qué se recomendaría? |
 | 📘 Acerca del análisis | Fuente, método, limitaciones, glosario y autoría |
 
+## Estructura del repositorio
+
+```
+├── app.py                                   # Código principal del dashboard
+├── WA_Fn-UseC_-HR-Employee-Attrition.csv    # Dataset (IBM HR Analytics, ~225 KB)
+├── requirements.txt                         # Librerías necesarias (streamlit, pandas, numpy, scipy, plotly)
+├── .streamlit/config.toml                   # Tema visual de la app
+├── docs/captura_dashboard.png               # Captura de pantalla
+└── README.md
+```
+
+## Instalación y ejecución local
+
+Requisitos: **Python 3.11 o superior** y **Git**.
+
+```bash
+# 1. Clonar el repositorio
+https://github.com/christiamricop91-jpg/ITEM-D
+cd dashboard-rotacion-ibm-hr
+
+# 2. (Opcional) Crear y activar un entorno virtual
+python -m venv .venv
+source .venv/bin/activate        # En Windows: .venv\Scripts\activate
+
+# 3. Instalar dependencias
+pip install -r requirements.txt
+
+# 4. Ejecutar el dashboard
+streamlit run app.py
+```
+
+El dashboard se abre en el navegador en **http://localhost:8501**.
+
+> Si el archivo CSV no está en la carpeta, descárgalo desde
+> [Kaggle](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset) y guárdalo junto a
+> `app.py` con el nombre `WA_Fn-UseC_-HR-Employee-Attrition.csv`.
+
+## Tecnologías
+
+Python · Streamlit · pandas · NumPy · Plotly · SciPy
+
+## Autor
+
+| | |
+|---|---|
 | **Estudiante** | Cristian Camilo Rico Parroquiano |
 | **Curso** | Programación para el análisis de datos (203008069) — Grupo 38 |
 | **Tutor** | Gerardo Avendaño Prieto |
